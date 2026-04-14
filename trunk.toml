@@ -1,0 +1,18 @@
+[build]
+target = "frontend/index.html"
+dist = "dist"
+no_sri = true
+
+[serve]
+addresses = ["127.0.0.1"]
+aliases = ["http://dev.com"] 
+port = 8080 
+
+
+
+[tools]
+tailwindcss="4.2.2"
+sass="1.99.0"
+
+
+

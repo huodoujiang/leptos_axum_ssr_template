@@ -1,0 +1,8 @@
+:root:has(input.theme-controller[value=mytheme]:checked),[data-theme="corporate"] {
+  color-scheme: light;
+
+
+  --core-horizontal-nav-height:50px; // 横向导航栏高度
+  --core-vertical-nav-width:150px; // 纵向导航栏宽度
+  --core-nav-color:white; // 导航栏文字颜色
+}
